@@ -1,0 +1,20 @@
+{
+  "name": "modernize",
+  "package": "modernize",
+  "version": "1.0.0",
+  "title": "مكتبة modernize — مكتبة libmodernize للغة APL للغة APL",
+  "description": "مكتبة libmodernize للغة APL. كلمات عربية للغة APL تلف حزمة libmodernize.",
+  "entry": "modernize_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "modernize"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "modernize"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-modernize"
+}
